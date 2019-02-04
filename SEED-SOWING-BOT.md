@@ -73,15 +73,15 @@
 
 ## 1.3 Identify constraints
 
-1.weight of the bot should not exceed 5 kgs.
+1.Weight of the bot should not exceed 5 kgs.
 
-2.cost of the bot should not exceed Rs 4000.
+2.Cost of the bot should not exceed Rs 4000.
 
 3.It should contain at least 2 types of seeds.
 
 4.The size of the bot should be in between 25X20 cmXcm.
 
-5.it be able to sow 50-60 seeds in 30 min.
+5.It be able to sow 50-60 seeds in 30 min.
 
 
 ### Problem definition version 1.2
@@ -91,15 +91,15 @@
  
 ## 1.3 Establish functions 
 
-1.it should adjust the depth and spacing of seeds as need.
+1.It should adjust the depth and spacing of seeds as need.
 
-2.it should have a sieve to separate fine sized seeds.
+2.It should have a sieve to separate fine sized seeds.
 
-3.it should be able to detect any obstacles in front of it.
+3.It should be able to detect any obstacles in front of it.
 
-4.it should be able to identify the types of soil.
+4.It should be able to identify the types of soil.
 
-5.it should work on solar power in day time.
+5.It should work on solar power in day time.
 
 ### Problem definition version 1.3
 
