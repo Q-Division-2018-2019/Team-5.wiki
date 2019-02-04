@@ -11,7 +11,7 @@
 |2.What can be the  size of the bot?|These robots have been extensively used but in large scale. We will try to make it as compact as possible for easy movement on the fields.|
 |3.What other features can be installed?|Other features like a sieve can be installed in order separate fine seeds.|
 |4.How much can it cost for building this bot?|It may cost approximately Rs 5000 or above which depends on the quality of material used and the mechanical and electronic components which are needed to make the robot.|
-|5.How much of seeds can it sow within 5 minutes?|It can approximately sow 30 seeds in 5 minutes.|
+|5.How much of seeds can it sow within 5 minutes?|It can approximately sow 10 seeds in 5 minutes.|
 |6.What can be the approximate weight of the bot?|We are aiming to make it compact and  not heavy so we are aiming to make it less than 5 kgs|
 |7.Will it be made to run on battery?|Yes the power will be supplied through a rechargeable battery.|
 |8.Will it be control the proper depth and spacing of seeds?|Yes  it will meter the seeds at controlled rate with seed metering device and drop uniformly at desired depth and spacing without injury of seeds.|
