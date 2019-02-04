@@ -79,10 +79,10 @@
 
 3.It should contain at least 2 types of seeds.
 
-4.The size of the bot should be in between 30 X 25 cmxcm.
+4.The size of the bot should be in between 25X20 cmXcm.
 
 ### Problem definition version 1.2
-|To build a seed sowing bot which will use in sowing seeds in fields to increase the efficiency of planting and also reduce the problem encountered in manual planting. It should be automatic in its operations and is as well as eco-friendly so it does not harm the environment and user friendly so that people can access the bot easily, also it must be cost efficient so that people can easily afford. The weight of the bot should be less than 5 kgs, compact in size and the cost should be less than 4000. It should contain at least two types of seeds.|
+|To build a seed sowing bot which will use in sowing seeds in fields to increase the efficiency of planting and also reduce the problem encountered in manual planting. It should be automatic in its operations and is as well as eco-friendly so it does not harm the environment and user friendly so that people can access the bot easily, also it must be cost efficient so that people can easily afford. The weight of the bot should be less than 5 kgs, compact in size and the cost should be less than 4000. It should contain at least two types of seeds.Its size should not exceeds the dimension 25X20 cmXcm|
 |--------|
  
 ## 1.3 Establish functions 
@@ -97,7 +97,7 @@
 
 ### Problem definition version 1.3
 
-|To build a seed sowing bot which will use in sowing seeds in fields to increase the efficiency of planting and also reduce the problem encountered in manual planting. It should be automatic in its operations and is as well as eco-friendly so it does not harm the environment and user friendly so that people can access the bot easily, also it must be cost efficient so that people can easily afford. The weight of the bot should be less than 5 kgs, compact in size and the cost should be less than 4000. It should contain at least two types of seeds. The function of the bot may include to adjust the depth and spacing of seeds as need and it should have a sieve to separate fine sized seeds.it should also be detect any obstacle in front of it and identify the types of soil.|
+|To build a seed sowing bot which will use in sowing seeds in fields to increase the efficiency of planting and also reduce the problem encountered in manual planting. It should be automatic in its operations and is as well as eco-friendly so it does not harm the environment and user friendly so that people can access the bot easily, also it must be cost efficient so that people can easily afford. The weight of the bot should be less than 5 kgs, compact in size and the cost should be less than 4000. It should contain at least two types of seeds.Its size should not exceeds the dimension 25X20 cmXcm. The function of the bot may include to adjust the depth and spacing of seeds as need and it should have a sieve to separate fine sized seeds.it should also be detect any obstacle in front of it and identify the types of soil.|
 |---------|
 
 
