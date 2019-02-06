@@ -99,11 +99,11 @@
 
 4.It should be able to identify the types of soil.
 
-5.It should work on solar power in day time.
+5.It should be able to sow two types of seeds at a time.
 
 ### Problem definition version 1.3
 
-|To build a seed sowing bot which will use in sowing seeds in fields to increase the efficiency of planting and also reduce the problem encountered in manual planting. It should be automatic in its operations and is as well as eco-friendly so it does not harm the environment and user friendly so that people can access the bot easily, also it must be cost efficient so that people can easily afford. The weight of the bot should be less than 5 kgs, compact in size and the cost should be less than 4000. It should contain at least two types of seeds.Its size should not exceeds the dimension 25X20 cmXcm.it should be able to sow 50-60 seeds in 30 min. The function of the bot may include to adjust the depth and spacing of seeds as need and it should have a sieve to separate fine sized seeds.it should also be detect any obstacle in front of it and identify the types of soil.in day time it should be able to work on solar power.|
+|To build a seed sowing bot which will use in sowing seeds in fields to increase the efficiency of planting and also reduce the problem encountered in manual planting. It should be automatic in its operations and is as well as eco-friendly so it does not harm the environment and user friendly so that people can access the bot easily, also it must be cost efficient so that people can easily afford. The weight of the bot should be less than 5 kgs, compact in size and the cost should be less than 4000. It should contain at least two types of seeds.Its size should not exceeds the dimension 25X20 cmXcm.it should be able to sow 50-60 seeds in 30 min. The function of the bot may include to adjust the depth and spacing of seeds as need and it should have a sieve to separate fine sized seeds.it should also be detect any obstacle in front of it and identify the types of soil.it should be able to sow two types of seeds at a time.|
 |---------|
 
 
