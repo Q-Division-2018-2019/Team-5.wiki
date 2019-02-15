@@ -22,7 +22,7 @@
 ![functionaltree](https://user-images.githubusercontent.com/46931837/52875079-71b4f800-3179-11e9-8b82-f512c5a144df.jpg)
 
 ## Glass box
-![img_20190215_230916](https://user-images.githubusercontent.com/46931837/52875821-4af7c100-317b-11e9-81f7-44cc331ee06f.jpg)
+![img_20190215_230916](https://user-images.githubusercontent.com/46931837/52876227-98286280-317c-11e9-8f1a-d220a1e8532c.jpg)
 
 ## Morphological chart
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
