@@ -8,8 +8,7 @@
 |       |covering seed|
 
 ## Black box 
-![img_20190215_231052](https://user-images.githubusercontent.com/46931837/52875487-775f0d80-317a-11e9-9ec7-67b7359b3202.jpg)
-
+![img_20190215_231052](https://user-images.githubusercontent.com/46931837/52876172-6e6f3b80-317c-11e9-8eec-e1213fd0786e.jpg)
 
 | Functions of the system |
 |------------------------------|
