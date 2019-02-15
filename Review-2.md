@@ -34,6 +34,7 @@
 # concept 1
 ![img_20190215_231231](https://user-images.githubusercontent.com/46931837/52875219-de2ff700-3179-11e9-9a52-bad20d0a0ad9.jpg)
 # concept 2
+![img_20190215_231212](https://user-images.githubusercontent.com/46931837/52875332-1fc0a200-317a-11e9-98d6-1883f27242a6.jpg)
 # concept 3
 # concept 4
 	
