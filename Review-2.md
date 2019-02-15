@@ -1,5 +1,5 @@
 # Problem definition 
-### Design automatic sowing speed and efficiency eco-friendly and user friendly. Cost of the bot should not exceed RS 4000, weight should not exceed 5Kg. It should contain at least 2 types of seed and able to sow 3-4 seeds in 1 min and size should not exceed 25*20 cm*cm. It should adjust the depth and spacing of seed as need, able to identify any obstacles in front of it by an signals, able to identify type of soil and able to sow two type of seed at a time. Depth of the seed should be 2-3 ft and distance between the seed must be in between 6-8 inches.
+### Design automatic sowing speed and efficiency Eco-friendly and user friendly. Cost of the bot should not exceed RS 4000, weight should not exceed 5 Kg. It should contain at least 2 types of seed and able to sow 3-4 seeds in 1 min and size should not exceed 25X20 cmXcm. It should adjust the depth and spacing of seed as need, able to identify any obstacles in front of it by an signals, able to identify type of soil and able to sow two type of seed at a time. Depth of the seed should be 2-3 ft and distance between the seed must be in between 6-8 inches.
 ## List of the inputs, outputs of the system 
 |Inputs|Outputs|
 |---------------|----------------|
@@ -18,6 +18,7 @@
 |5. Depth of the seed should be 2-3 ft.|
 |6.Distance between the seed must be in between 6-8 inches.|
 ## functional tree
+![functionaltree](https://user-images.githubusercontent.com/46931837/52875079-71b4f800-3179-11e9-8b82-f512c5a144df.jpg)
 
 ## Glass box
 ## Morphological chart
