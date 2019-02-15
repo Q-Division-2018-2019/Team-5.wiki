@@ -35,7 +35,7 @@
 |Dispense the seed|Rotating disc|Funnel system|pipe|	
 |Level the soil|Metal sheet|Wooden bar|Metal bar|
 # concept 1
-
+![img_20190215_231231](https://user-images.githubusercontent.com/46931837/52876397-213f9980-317d-11e9-802c-13d1635fba10.jpg)
 # concept 2
 
 # concept 3
