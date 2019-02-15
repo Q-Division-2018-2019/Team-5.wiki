@@ -1,0 +1,43 @@
+# Problem definition 
+### Design automatic sowing speed and efficiency eco-friendly and user friendly. Cost of the bot should not exceed RS 4000, weight should not exceed 5Kg. It should contain at least 2 types of seed and able to sow 3-4 seeds in 1 min and size should not exceed 25*20 cm*cm. It should adjust the depth and spacing of seed as need, able to identify any obstacles in front of it by an signals, able to identify type of soil and able to sow two type of seed at a time. Depth of the seed should be 2-3 ft and distance between the seed must be in between 6-8 inches.
+## List of the inputs, outputs of the system 
+|Inputs|Outputs|
+|---------------|----------------|
+|1.power supply|Digging|
+|2.seeds|putting the seed|
+|       |covering seed|
+
+## Black box 
+
+| Functions of the system |
+|------------------------------|
+|1.It should adjust the depth for digging and spacing of seeds as needed.|
+|2.It should able to identify the type of soil.|
+|3.It should able to detect any obstacles int front of it.| 
+|4.It should able to sow two types of seeds at a time.|
+|5. Depth of the seed should be 2-3 ft.|
+|6.Distance between the seed must be in between 6-8 inches.|
+## functional tree
+
+## Glass box
+## Morphological chart
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|-------|
+|To Dig the soil|plough| Metal claw|driller|excavator|
+|Holding|Lower linkage| Top link|Spool and hydraulics|Simple steel bar|
+|Movement/orientation|Belt and pulley mechanism (movement)|rack and pinion( movement)|Ball and socket system(orientation)|Stabilizer bar|
+|Storing of seed|metal box|funnel|
+|Movement |wheels|Track chain|
+|Dispense the seed|Rotating disc|Funnel system|pipe|	
+|Level the soil|Metal sheet|Wooden bar|Metal bar|
+# concept 1
+# concept 2
+# concept 3
+# concept 4
+	
+
+	
+	
+	
+
+
