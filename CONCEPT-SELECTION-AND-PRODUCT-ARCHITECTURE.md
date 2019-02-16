@@ -1,1 +1,37 @@
-## WEIGHT ASSIGNED TO PRIORITIZED OBJECTIVES
+# WEIGHT ASSIGNED TO PRIORITIZED OBJECTIVES:
+
+### 1. cost efficient 
+### 2. Automatic
+### 3. Sowing speed
+### 4. Sowing efficiently
+### 5. Eco friendly and user friendly
+
+# Weightage for the objectives:
+|Objectives|Weightage|
+|----------|----------|
+|Cost efficient|8|
+|Automatic|7|
+|Sowing speed|5|
+|Sowing efficiency|4|
+|Eco friendly and user friendly|3|
+
+# PUGH Chart:
+
+|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|----------|----------|--------|---------|----------|----------|
+|Cost efficient|8|0|datum|0|0|
+|Automatic|7|0|datum|0|0|
+|Sowing speed|5|0|datum|0|0|
+|Sowing efficiency|4|0|datum|0|0|
+|Eco friendly and user friendly|3|0|datum|0|0|
+|+ score||0|datum|0|0|
+|- score||0|datum|0|0|
+|TOTAL||0|datum|0|0|
+
+
+
+
+
+
+
+
