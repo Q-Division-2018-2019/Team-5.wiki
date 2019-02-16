@@ -1,5 +1,5 @@
 # Design 1 
-![img_20190215_231231](https://user-images.githubusercontent.com/46931837/52876397-213f9980-317d-11e9-802c-13d1635fba10.jpg)
+![img_20190215_231231](https://user-images.githubusercontent.com/46931837/52901217-4b00cb00-3226-11e9-9834-96e27524005b.jpg)
 * Movement of the machine by seed drill ground wheel
 * Adjustment driller is fixed
 * Seed storage is funnel and dispence seed by rotating disk 
