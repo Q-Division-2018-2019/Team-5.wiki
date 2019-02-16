@@ -66,7 +66,16 @@ Soil is leveled by sand coverer
 ||Sowing efficiency|||
 ||Eco friendly and user friendly|||
 # Selected design
-# Function tree
+##  Function tree
+![functionaltree](https://user-images.githubusercontent.com/46931837/52875079-71b4f800-3179-11e9-8b82-f512c5a144df.jpg)
+###  Function and subfunction 
+|Function |subfunction |
+|---------|------------|
+|digging | |
+| | |
+| | |
+| | |
+## Clustring of the system
 
 # Subsystem identified:
 ### 1. Storing and dispensing unit
