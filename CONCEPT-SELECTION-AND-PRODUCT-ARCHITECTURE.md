@@ -29,6 +29,14 @@
 |TOTAL||0|datum|0|0|
 
 
+# Subsystem identified:
+### 1. Storing and dispensing unit
+### 2. Digging unit
+### 3. covering unit
+### 4. Mobilising unit
+### 5. control unit
+
+
 
 
 
