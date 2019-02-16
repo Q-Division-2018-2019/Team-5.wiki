@@ -45,27 +45,28 @@ Soil is leveled by sand coverer
 ## Justification of pugh chart:
 |design no|objective|Score given|justification|
 |--------|--------|---------|--------|
-|1.||||
-|||||
-|||||
-|||||
-|||||
-|2.||||
-|||||
-|||||
-|||||
-|||||
-|3.||||
-|||||
-|||||
-|||||
-|||||
-|4.||||
-|||||
-|||||
-|||||
-|||||
-
+|1.|cost efficient |||
+||Automatic|||
+||Sowing speed|||
+||Sowing efficiency|||
+||Eco friendly and user friendly|||
+|2.|cost efficient |||
+||Automatic|||
+||Sowing speed|||
+||Sowing efficiency|||
+||Eco friendly and user friendly|||
+|3.|cost efficient |||
+||Automatic|||
+||Sowing speed|||
+||Sowing efficiency|||
+||Eco friendly and user friendly|||
+|4.|cost efficient |||
+||Automatic|||
+||Sowing speed|||
+||Sowing efficiency|||
+||Eco friendly and user friendly|||
+# Selected design
+# Function tree
 
 # Subsystem identified:
 ### 1. Storing and dispensing unit
