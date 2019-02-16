@@ -28,6 +28,30 @@
 |- score||0|datum|0|0|
 |TOTAL||0|datum|0|0|
 
+## Justification of pugh chart:
+|design no|objective|Score given|justification|
+|--------|--------|---------|--------|
+|1.||||
+|||||
+|||||
+|||||
+|||||
+|2.||||
+|||||
+|||||
+|||||
+|||||
+|3.||||
+|||||
+|||||
+|||||
+|||||
+|4.||||
+|||||
+|||||
+|||||
+|||||
+
 
 # Subsystem identified:
 ### 1. Storing and dispensing unit
