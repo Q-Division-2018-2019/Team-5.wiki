@@ -1,6 +1,17 @@
-# Design1 
-
-
+# Design 1 
+![img_20190215_231231](https://user-images.githubusercontent.com/46931837/52876397-213f9980-317d-11e9-802c-13d1635fba10.jpg)
+Movement of the machine by seed drill ground wheel 
+Adjustment driller is fixed 
+Seed storage is funnel and dispence seed by rotating disk 
+Soil is leveled by sliding plates  
+# Design 2
+![img_20190215_231209](https://user-images.githubusercontent.com/46931837/52876403-24d32080-317d-11e9-847c-5462b4c556e9.jpg)
+Movement of the machine by wheels
+ Adjustment plough is fixed 
+Seed storage is metal box and dispence seed by rotating disk 
+Soil is leveled by sand coverer 
+# Design 3
+# Design 4
 # WEIGHT ASSIGNED TO PRIORITIZED OBJECTIVES:
 
 ### 1. cost efficient 
