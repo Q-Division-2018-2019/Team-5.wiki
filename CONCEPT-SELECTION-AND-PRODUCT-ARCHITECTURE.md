@@ -36,6 +36,17 @@
 ### 4. Mobilising unit
 ### 5. control unit
 
+# Subsystem interaction details:
+
+### 1. Storing and dispensing unit
+
+||Digging unit|covering unit|Mobilising unit|control unit|
+|-----|-------|--------|--------|-------|
+|Material|||||
+|Energy|||||
+|Data|||||
+|Spatial arrangement|||||
+
 
 
 
