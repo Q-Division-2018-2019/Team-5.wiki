@@ -47,7 +47,41 @@
 |Data|||||
 |Spatial arrangement|||||
 
+### 2. Digging unit
 
+||Storing and dispensing unit|covering unit|Mobilising unit|control unit|
+|-----|-------|--------|--------|-------|
+|Material|||||
+|Energy|||||
+|Data|||||
+|Spatial arrangement|||||
+
+### 3. Covering unit
+
+||Storing and dispensing unit|digging unit|Mobilising unit|control unit|
+|-----|-------|--------|--------|-------|
+|Material|||||
+|Energy|||||
+|Data|||||
+|Spatial arrangement|||||
+
+### 4. Mobilising unit
+
+||Storing and dispensing unit|digging unit|covering unit|control unit|
+|-----|-------|--------|--------|-------|
+|Material|||||
+|Energy|||||
+|Data|||||
+|Spatial arrangement|||||
+
+### 5. control unit
+
+||Storing and dispensing unit|digging unit|covering unit|mobilising unit|
+|-----|-------|--------|--------|-------|
+|Material|||||
+|Energy|||||
+|Data|||||
+|Spatial arrangement|||||
 
 
 
