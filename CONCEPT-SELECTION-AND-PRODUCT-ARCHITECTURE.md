@@ -47,36 +47,36 @@
 |Automatic|8|0|datum|0|0|
 |Sowing speed|7|-1|datum|+1|+2|
 |Sowing efficiency|9|-1|datum|+2|+2|
-|Eco friendly and user friendly|4|+1|datum|+1|+2|
-|+ score||+9|0|+34|+45|
+|Eco friendly and user friendly|4|+1|datum|+1|+1|
+|+ score||+9|0|+34|+41|
 |- score||-16|0|0|0|
-|TOTAL||-7|0|+34|+45|
+|TOTAL||-7|0|+34|+41|
 
 ### The concept selected through PUGH chart is design 4 as it gets highest score.
 
 ## Justification of pugh chart:
 |design no|objective|Score given|justification|
 |--------|--------|---------|--------|
-|1.|cost efficient |||
-||Automatic|||
-||Sowing speed|||
-||Sowing efficiency|||
-||Eco friendly and user friendly|||
-|2.|cost efficient |||
-||Automatic|||
-||Sowing speed|||
-||Sowing efficiency|||
-||Eco friendly and user friendly|||
-|3.|cost efficient |||
-||Automatic|||
-||Sowing speed|||
-||Sowing efficiency|||
-||Eco friendly and user friendly|||
-|4.|cost efficient |||
-||Automatic|||
-||Sowing speed|||
-||Sowing efficiency|||
-||Eco friendly and user friendly|||
+|1.|cost efficient |+5||
+||Automatic|0||
+||Sowing speed|-7||
+||Sowing efficiency|-9||
+||Eco friendly and user friendly|+4||
+|2.|cost efficient |datum|-|
+||Automatic|datum|-|
+||Sowing speed|datum|-|
+||Sowing efficiency|datum|-|
+||Eco friendly and user friendly|datum|-|
+|3.|cost efficient |+5||
+||Automatic|0||
+||Sowing speed|+7||
+||Sowing efficiency|+18||
+||Eco friendly and user friendly|+4||
+|4.|cost efficient |+5||
+||Automatic|0||
+||Sowing speed|+14||
+||Sowing efficiency|+14||
+||Eco friendly and user friendly|+4||
 # Selected design
 ##  Function tree
 ![functionaltree](https://user-images.githubusercontent.com/46931837/52875079-71b4f800-3179-11e9-8b82-f512c5a144df.jpg)
