@@ -12,6 +12,8 @@
 * Soil is leveled by sand coverer 
 # Design 3
 # Design 4
+![img_20190217_191834 2](https://user-images.githubusercontent.com/46931837/52914177-5ec23500-32eb-11e9-95a6-0315e7ad655b.jpg)
+
 # WEIGHT ASSIGNED TO PRIORITIZED OBJECTIVES:
 
 ### 1. cost efficient 
