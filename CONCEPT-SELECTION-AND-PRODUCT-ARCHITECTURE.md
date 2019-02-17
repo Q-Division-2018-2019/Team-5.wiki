@@ -43,40 +43,40 @@
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|----------|--------|---------|----------|----------|
-|Cost efficient|5|+1|datum|+1|+1|
+|Cost efficient|5|+1|datum|-1|+1|
 |Automatic|8|0|datum|0|0|
-|Sowing speed|7|-1|datum|+1|+2|
+|Sowing speed|7|-1|datum|-1|-1|
 |Sowing efficiency|9|-1|datum|+2|+2|
 |Eco friendly and user friendly|4|+1|datum|+1|+1|
-|+ score||+9|0|+34|+41|
-|- score||-16|0|0|0|
-|TOTAL||-7|0|+34|+41|
+|+ score||+9|0|+22|+27|
+|- score||-16|0|-12|-7|
+|TOTAL||-7|0|+10|+20|
 
 ### The concept selected through PUGH chart is design 4 as it gets highest score.
 
-## Justification of pugh chart:
+## Justification of PUGH chart:
 |design no|objective|Score given|justification|
 |--------|--------|---------|--------|
-|1.|cost efficient |+5||
-||Automatic|0||
-||Sowing speed|-7||
-||Sowing efficiency|-9||
-||Eco friendly and user friendly|+4||
+|1.|cost efficient |+5|less complex design so needs less components|
+||Automatic|0|every bot is automatic|
+||Sowing speed|-7|design 2 works in 2 row at a time so it will take much time than design 2 |
+||Sowing efficiency|+1|it will take less power than design 2 because of less operative components|
+||Eco friendly and user friendly|+4|design 1 is less complex than 2 so its easy to operate |
 |2.|cost efficient |datum|-|
 ||Automatic|datum|-|
 ||Sowing speed|datum|-|
 ||Sowing efficiency|datum|-|
 ||Eco friendly and user friendly|datum|-|
-|3.|cost efficient |+5||
-||Automatic|0||
-||Sowing speed|+7||
+|3.|cost efficient |+5|less complex design so needs less components|
+||Automatic|0|every bot is automatic|
+||Sowing speed|-7|design 2 can sow in two row at a time|
 ||Sowing efficiency|+18||
-||Eco friendly and user friendly|+4||
-|4.|cost efficient |+5||
-||Automatic|0||
-||Sowing speed|+14||
-||Sowing efficiency|+14||
-||Eco friendly and user friendly|+4||
+||Eco friendly and user friendly|+4|design 4 is less complex than 2 so its easy to operate|
+|4.|cost efficient |+5|less complex design so needs less components|
+||Automatic|0|every bot is automatic|
+||Sowing speed|-7|design 2 can sow in two row at a time|
+||Sowing efficiency|+18||
+||Eco friendly and user friendly|+4|design 4 is less complex than 2 so its easy to operate|
 # Selected design
 ##  Function tree
 ![functionaltree](https://user-images.githubusercontent.com/46931837/52875079-71b4f800-3179-11e9-8b82-f512c5a144df.jpg)
