@@ -71,7 +71,7 @@
 ||Automatic|0|every bot is automatic|
 ||Sowing speed|-7|design 2 can sow in two row at a time|
 ||Sowing efficiency|+18||
-||Eco friendly and user friendly|+4|design 4 is less complex than 2 so its easy to operate|
+||Eco friendly and user friendly|+4|design 3 is less complex than 2 so its easy to operate|
 |4.|cost efficient |+5|less complex design so needs less components|
 ||Automatic|0|every bot is automatic|
 ||Sowing speed|-7|design 2 can sow in two row at a time|
