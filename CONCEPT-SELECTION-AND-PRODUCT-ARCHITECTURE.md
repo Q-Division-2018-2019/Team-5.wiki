@@ -13,7 +13,10 @@
 # Design 3
 # Design 4
 ![img_20190217_191834 2](https://user-images.githubusercontent.com/46931837/52914177-5ec23500-32eb-11e9-95a6-0315e7ad655b.jpg)
-
+* Movement of the machine by wheels
+* Adjustment which move up-down plough is fixed 
+* Soil is leveled by metal sheet 
+* Seed storage is box and dispence seed by rotating disk through funel
 # WEIGHT ASSIGNED TO PRIORITIZED OBJECTIVES:
 
 ### 1. cost efficient 
