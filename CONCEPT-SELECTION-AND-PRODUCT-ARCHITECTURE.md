@@ -15,7 +15,7 @@
 
 # Design 4
 ![img_20190217_191834 2](https://user-images.githubusercontent.com/46931837/52914177-5ec23500-32eb-11e9-95a6-0315e7ad655b.jpg)
-* Movement of the machine by wheels
+* Movement of the machine by catapillar track wheel.
 * Adjustment which move up-down plough is fixed 
 * Soil is leveled by metal sheet 
 * Seed storage is box and dispence seed by rotating disk through funel
@@ -30,24 +30,24 @@
 # Weightage for the objectives:
 |Objectives|Weightage|
 |----------|----------|
-|Cost efficient|8|
-|Automatic|7|
-|Sowing speed|5|
-|Sowing efficiency|4|
-|Eco friendly and user friendly|3|
+|Cost efficient|5|
+|Automatic|8|
+|Sowing speed|7|
+|Sowing efficiency|9|
+|Eco friendly and user friendly|4|
 
 # PUGH Chart:
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|----------|--------|---------|----------|----------|
-|Cost efficient|8|0|datum|0|0|
-|Automatic|7|0|datum|0|0|
-|Sowing speed|5|0|datum|0|0|
-|Sowing efficiency|4|0|datum|0|0|
-|Eco friendly and user friendly|3|0|datum|0|0|
-|+ score||0|datum|0|0|
-|- score||0|datum|0|0|
-|TOTAL||0|datum|0|0|
+|Cost efficient|5|+1|datum|+1|+1|
+|Automatic|8|0|datum|0|0|
+|Sowing speed|7|-1|datum|+1|+2|
+|Sowing efficiency|9|-1|datum|+2|+2|
+|Eco friendly and user friendly|4|+1|datum|+1|+2|
+|+ score||+9|0|+34|+45|
+|- score||-16|0|0|0|
+|TOTAL||-7|0|+34|+45|
 
 ## Justification of pugh chart:
 |design no|objective|Score given|justification|
@@ -101,46 +101,46 @@
 
 ||Digging unit|covering unit|Mobilising unit|control unit|
 |-----|-------|--------|--------|-------|
-|Material|||||
-|Energy|||||
-|Data|||||
-|Spatial arrangement|||||
+|Material|0|0|0|0|
+|Energy|0|0|0|0|
+|Data|0|0|0|0|
+|Spatial arrangement|1|0|0|0|
 
 ### 2. Digging unit
 
 ||Storing and dispensing unit|covering unit|Mobilising unit|control unit|
 |-----|-------|--------|--------|-------|
-|Material|||||
-|Energy|||||
-|Data|||||
-|Spatial arrangement|||||
+|Material|0|0|0|0|
+|Energy|0|0|0|0|
+|Data|0|0|0|0|
+|Spatial arrangement|1|0|0|0|
 
 ### 3. Covering unit
 
 ||Storing and dispensing unit|digging unit|Mobilising unit|control unit|
 |-----|-------|--------|--------|-------|
-|Material|||||
-|Energy|||||
-|Data|||||
-|Spatial arrangement|||||
+|Material|0|0|0|0|
+|Energy|0|0|0|0|
+|Data|0|0|0|0|
+|Spatial arrangement|0|0|0|0|
 
 ### 4. Mobilising unit
 
 ||Storing and dispensing unit|digging unit|covering unit|control unit|
 |-----|-------|--------|--------|-------|
-|Material|||||
-|Energy|||||
-|Data|||||
-|Spatial arrangement|||||
+|Material|0|0|0|0|
+|Energy|0|0|0|0|
+|Data|0|0|0|0|
+|Spatial arrangement|0|0|0|0|
 
 ### 5. control unit
 
 ||Storing and dispensing unit|digging unit|covering unit|mobilising unit|
 |-----|-------|--------|--------|-------|
-|Material|||||
-|Energy|||||
-|Data|||||
-|Spatial arrangement|||||
+|Material|0|0|0|0|
+|Energy|0|0|0|0|
+|Data|0|1|0|1|
+|Spatial arrangement|0|0|0|0|
 
 
 
