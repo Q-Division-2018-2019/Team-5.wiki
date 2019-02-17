@@ -52,6 +52,8 @@
 |- score||-16|0|0|0|
 |TOTAL||-7|0|+34|+45|
 
+### The concept selected through PUGH chart is design 4 as it gets highest score.
+
 ## Justification of pugh chart:
 |design no|objective|Score given|justification|
 |--------|--------|---------|--------|
@@ -127,6 +129,8 @@
 |Data|0|0|0|0|
 |Spatial arrangement|0|0|0|0|
 
+covering unit should be placed in the back side of bot so that it can cover the seeds as it moves forward.
+
 ### 4. Mobilising unit
 
 ||Storing and dispensing unit|digging unit|covering unit|control unit|
@@ -144,6 +148,8 @@
 |Energy|0|0|0|0|
 |Data|0|1|0|1|
 |Spatial arrangement|0|0|0|0|
+
+Control unit guides the working of all subfunctions.
 
 
 
