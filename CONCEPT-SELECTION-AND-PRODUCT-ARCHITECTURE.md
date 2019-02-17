@@ -15,7 +15,7 @@
 * Movement of the  machine by wheels.
 * Driller is used and it moves in vertical direction.
 * Seed is stored in square box and dispence seed by rotating disk.
-*soil is leveled by metal plate.
+* soil is leveled by metal plate.
 # Design 4
 ![img_20190217_191834 2](https://user-images.githubusercontent.com/46931837/52914177-5ec23500-32eb-11e9-95a6-0315e7ad655b.jpg)
 * Movement of the machine by catapillar track wheel.
