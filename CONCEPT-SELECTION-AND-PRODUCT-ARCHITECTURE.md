@@ -70,12 +70,12 @@
 |3.|cost efficient |+5|less complex design so needs less components|
 ||Automatic|0|every bot is automatic|
 ||Sowing speed|-7|design 2 can sow in two row at a time|
-||Sowing efficiency|+18||
+||Sowing efficiency|+18|it has only one driller to digging but in design 2 two digging unit is working so design 3 needs less power|
 ||Eco friendly and user friendly|+4|design 3 is less complex than 2 so its easy to operate|
 |4.|cost efficient |+5|less complex design so needs less components|
 ||Automatic|0|every bot is automatic|
 ||Sowing speed|-7|design 2 can sow in two row at a time|
-||Sowing efficiency|+18||
+||Sowing efficiency|+18|It is less complex than design 2 so needs less components and less power|
 ||Eco friendly and user friendly|+4|design 4 is less complex than 2 so its easy to operate|
 # Selected design
 ##  Function tree
