@@ -150,6 +150,8 @@ covering unit should be placed in the back side of bot so that it can cover the 
 |Spatial arrangement|0|0|0|0|
 
 Control unit guides the working of all subfunctions.
+# COMPONENT HIERACHEY
+![screenshot 2](https://user-images.githubusercontent.com/46931837/54035291-08a42b80-41df-11e9-8dea-b9380a8ccb63.png)
 
 
 
