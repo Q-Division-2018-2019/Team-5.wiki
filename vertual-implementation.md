@@ -4,7 +4,7 @@
 |------|-------|----------|---------|
 |1.|DC motor|60 rpm|4|
 |2.|Aurduino mega|AT2560|1|
-|3.|Caterpillar track||1|
+|3.|Caterpillar track|simple robotic track|1|
 |4.|tooth crafted disc||2|
 |5.|12V DC battery||1|
 |6.|IR sensor||1|
