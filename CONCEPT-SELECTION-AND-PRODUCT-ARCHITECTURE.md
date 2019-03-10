@@ -104,50 +104,50 @@
 
 ### 1. Storing and dispensing unit
 
-||Digging unit|covering unit|Mobilising unit|control unit|
-|-----|-------|--------|--------|-------|
-|Material|0|0|0|0|
-|Energy|0|0|0|0|
-|Data|0|0|0|0|
-|Spatial arrangement|1|0|0|0|
+||Digging unit|covering unit|Mobilising unit|control unit|chassis|
+|-----|-------|--------|--------|-------|---------|
+|Material|0|0|0|0|0|
+|Energy|0|0|0|0|0|
+|Data|0|0|0|0|0|
+|Spatial arrangement|1|0|0|0|1|
 
 ### 2. Digging unit
 
-||Storing and dispensing unit|covering unit|Mobilising unit|control unit|
-|-----|-------|--------|--------|-------|
-|Material|0|0|0|0|
-|Energy|0|0|0|0|
-|Data|0|0|0|0|
-|Spatial arrangement|1|0|0|0|
+||Storing and dispensing unit|covering unit|Mobilising unit|control unit|chassis|
+|-----|-------|--------|--------|-------|-------|
+|Material|0|0|0|0|0|
+|Energy|0|0|0|0|0|
+|Data|0|0|0|0|0|
+|Spatial arrangement|1|0|0|0|1|
 
 ### 3. Covering unit
 
-||Storing and dispensing unit|digging unit|Mobilising unit|control unit|
-|-----|-------|--------|--------|-------|
-|Material|0|0|0|0|
-|Energy|0|0|0|0|
-|Data|0|0|0|0|
-|Spatial arrangement|0|0|0|0|
+||Storing and dispensing unit|digging unit|Mobilising unit|control unit|chassis|
+|-----|-------|--------|--------|-------|-------|
+|Material|0|0|0|0|0|
+|Energy|0|0|0|0|0|
+|Data|0|0|0|0|0|
+|Spatial arrangement|0|0|0|0|1|
 
 covering unit should be placed in the back side of bot so that it can cover the seeds as it moves forward.
 
 ### 4. Mobilising unit
 
-||Storing and dispensing unit|digging unit|covering unit|control unit|
-|-----|-------|--------|--------|-------|
-|Material|0|0|0|0|
-|Energy|0|0|0|0|
-|Data|0|0|0|0|
-|Spatial arrangement|0|0|0|0|
+||Storing and dispensing unit|digging unit|covering unit|control unit|chassis|
+|-----|-------|--------|--------|-------|-------|
+|Material|0|0|0|0|0|
+|Energy|0|0|0|0|0|
+|Data|0|0|0|0|0|
+|Spatial arrangement|0|0|0|0|1|
 
 ### 5. control unit
 
-||Storing and dispensing unit|digging unit|covering unit|mobilising unit|
-|-----|-------|--------|--------|-------|
-|Material|0|0|0|0|
-|Energy|0|0|0|0|
-|Data|0|1|0|1|
-|Spatial arrangement|0|0|0|0|
+||Storing and dispensing unit|digging unit|covering unit|mobilising unit|chassis|
+|-----|-------|--------|--------|-------|-------|
+|Material|0|0|0|0|0|
+|Energy|0|0|0|0|0|
+|Data|0|1|0|1|0|
+|Spatial arrangement|0|0|0|0|1|
 
 Control unit guides the working of all subfunctions.
 # COMPONENT HIERACHEY
