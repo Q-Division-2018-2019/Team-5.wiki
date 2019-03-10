@@ -12,3 +12,5 @@
 |5|funnels|steel|attached with pipe|2|
 |6| coupler | | | 2|
 |7|rotating disk| | |2|
+# Circuit diagram
+# Flow chart
