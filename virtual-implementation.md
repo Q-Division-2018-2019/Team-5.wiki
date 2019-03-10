@@ -11,3 +11,5 @@
 |4| Wheels|rubber|carter piller track wheels |2|
 |5|chassis|carbon steel|    |1|
 |6| coupler | | | 4|
+# Circuit diagram
+# Flow chart
