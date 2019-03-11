@@ -11,3 +11,6 @@
 |5|stand|carbon steel| |1|
 |6| coupler | | | 1|
 # Circuit diagram
+![Screenshot (44)](https://user-images.githubusercontent.com/46931837/54097084-939a4700-43d4-11e9-9048-0cd9c93024eb.png)
+# Flow chart
+![Screenshot (54)](https://user-images.githubusercontent.com/46931837/54097091-95fca100-43d4-11e9-9381-6b1c16877c6e.png)
