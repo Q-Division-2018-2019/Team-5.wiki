@@ -18,7 +18,9 @@
 
 
 
+
 # Circuit diagram
+![Screenshot (2)](https://user-images.githubusercontent.com/46938025/54255869-ce8cae00-457f-11e9-86e9-a59d1536bcf3.png)
 
 
 
