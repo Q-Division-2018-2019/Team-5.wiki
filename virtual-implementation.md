@@ -13,6 +13,9 @@
 |4| Wheels|rubber|carter piller track wheels |2|
 |5|chassis|carbon steel|    |1|
 |6| coupler | | | 4|
+|7| wires |copper wire coated with plastic| | |
+|8| bread board | | | 1|
+
 # Circuit diagram
 ![Screenshot (38)](https://user-images.githubusercontent.com/46931837/54089475-37f99a80-438f-11e9-881e-89b12952e1f8.png)
 # Flow chart
