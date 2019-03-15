@@ -11,6 +11,7 @@
 |4| rack and pinion| | | 1|
 |5|stand|carbon steel| |1|
 |6| coupler | | | 1|
+|7|breadboard| | |1|
 # Circuit diagram
 ![Screenshot (46)](https://user-images.githubusercontent.com/46931837/54089481-3c25b800-438f-11e9-935e-352bb8f80f4f.png)
 # Flow chart
