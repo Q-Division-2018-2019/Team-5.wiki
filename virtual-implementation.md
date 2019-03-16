@@ -1,7 +1,6 @@
 # SUB SYSTEM 
 ### MOVEMENT
 # 3D MODEL
-![Screen-Shot-2016-10-13-at-10 11 43-1024x536](https://user-images.githubusercontent.com/46938025/54255979-3511cc00-4580-11e9-885d-0f4483dd6fdb.png)
 
 
 # BILL OF MATERIALS 
