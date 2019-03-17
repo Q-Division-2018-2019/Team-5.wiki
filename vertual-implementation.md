@@ -10,6 +10,14 @@
 |6.|IR sensor||1|
 |7.|servo motor||1|
 |8.|rack and pinion||1|
+|9.|container|plastic|2|
+|10.|funnel|plastic|2|
+|11.|wires|male to male or male to female or female to female||
+|12.|pipe|pvc|2|
+|13.|plough|iron or steel|1|
+|14.|driller|iron or steel|1|
+|15.|relay|||
+|16.|bread board||1|
 
 # FLOW CHART
 
