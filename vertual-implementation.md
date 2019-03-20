@@ -23,6 +23,6 @@
 ![Screenshot (74)](https://user-images.githubusercontent.com/46931837/54659631-ad383e80-4af8-11e9-8125-e21874a653cc.png)
 
 # Circuit diagram
-file:///C:/Users/famous%20infra%20project/Desktop/Screenshot%20(6).png
+
 
 # 3D Model
