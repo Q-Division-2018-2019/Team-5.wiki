@@ -23,6 +23,6 @@
 ![Screenshot (74)](https://user-images.githubusercontent.com/46931837/54659631-ad383e80-4af8-11e9-8125-e21874a653cc.png)
 
 # Circuit diagram
-![Screenshot (4)](https://user-images.githubusercontent.com/46931837/54659627-a7425d80-4af8-11e9-98a1-1bd480cee9f4.png)
+
 
 # 3D Model
