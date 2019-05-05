@@ -17,3 +17,4 @@
 |9|Nut-bolts|||12|
 
 # Circuit diagram
+![Screenshot (90)](https://user-images.githubusercontent.com/46931837/57195509-2b4d8900-6f71-11e9-9358-b41f1b678a9c.png)
