@@ -20,6 +20,7 @@
 |17.|motor clamp||7|
 |18.|Nut-bolt|||
 |19.|c-channel||10 cm|
+|20.|Bluetooth module|serial module|1|
 # FLOW CHART
 ![Screenshot (86)](https://user-images.githubusercontent.com/46931837/57191852-a8640880-6f47-11e9-8a9b-c0356fd75ed3.png)
 
