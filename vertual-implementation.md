@@ -21,10 +21,11 @@
 |18.|Nut-bolt|||
 |19.|c-channel||10 cm|
 # FLOW CHART
-![Screenshot (74)](https://user-images.githubusercontent.com/46931837/54659631-ad383e80-4af8-11e9-8125-e21874a653cc.png)
+![Screenshot (86)](https://user-images.githubusercontent.com/46931837/57191852-a8640880-6f47-11e9-8a9b-c0356fd75ed3.png)
+
 
 # Circuit diagram
-![Screenshot (7)](https://user-images.githubusercontent.com/46949037/54660677-63058c00-4afd-11e9-9eaa-c3b34d2c6880.png)
+
 
 
 # 3D Model
