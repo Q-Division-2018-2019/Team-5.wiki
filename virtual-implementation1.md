@@ -17,5 +17,4 @@
 |10|Nut-bolts|||
 
 # Circuit diagram
-![Screenshot (45)](https://user-images.githubusercontent.com/46931837/54089489-4778e380-438f-11e9-8d06-f91d34fc7252.png)
-# Flow chart
+![Screenshot (92)](https://user-images.githubusercontent.com/46931837/57195545-98f9b500-6f71-11e9-8a59-532220d3b84a.png)
