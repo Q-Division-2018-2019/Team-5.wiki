@@ -9,11 +9,12 @@
 |1|DC geared Motor| | 12 v ,  rpm|4|
 |2| Relay| |2 channel relay|2|
 |3|Micro controller| Arduino mega|AT2560|1|
-|4| Wheels|rubber|carter piller track wheels |2|
+|4| Wheels|rubber|  |4|
 |5|chassis|carbon steel|    |1|
-|6| coupler | | | 4|
+|6| motor clamp | | | 4|
 |7| wires |copper wire coated with plastic| | |
 |8| bread board | | | 1|
+|9|Nut-bolts|||12|
 
 # Circuit diagram
 ![Screenshot (38)](https://user-images.githubusercontent.com/46931837/54089475-37f99a80-438f-11e9-881e-89b12952e1f8.png)
